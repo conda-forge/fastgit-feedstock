@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fastgit
-  version: "0.1.8"
+  version: "0.1.9"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fastgit-${{ version }}.tar.gz
-  sha256: e95086f8da9d33a6136411c4ef088c5f9d9855c700b2ac03e6c3e10bc7af1ca3
+  sha256: b1b65d57150245966f5947c8f91215b30f637919013bf177fb23842a58d4f744
 
 build:
   number: 0
